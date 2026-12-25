@@ -71,6 +71,8 @@ Pro unlocks all six tracks, the Track Builder, and your choice of marbles: glass
 
 Getting a new Mac? Click **Deactivate…** under Options on the old one, or deactivate it in the [customer portal](https://polar.sh/moran-software/portal), then paste the key on the new Mac.
 
+Pro needs an internet connection at least once every 30 days.
+
 ## Privacy
 
 - The tracks you build stay on your Mac.
