@@ -64,7 +64,7 @@ With Pro, the Track Builder under Options turns the board into your workshop. Yo
 
 Pro unlocks all six tracks, the Track Builder, and your choice of marbles: glass, steel or glowing, in nine colour sets, from 4 to 28 at a time. You also choose how often the track changes. The key is permanent, works on two Macs and needs no account.
 
-**[Buy Pro – 45 kr](https://buy.polar.sh/polar_cl_KT09jhTILa4FRMPxT1eLZ4lyjFm9yAwFpeSaD42AV5w)** – your key is sent by email right after purchase.
+**[Buy Pro – $4.49 / €4.49 / 45 kr](https://buy.polar.sh/polar_cl_KT09jhTILa4FRMPxT1eLZ4lyjFm9yAwFpeSaD42AV5w)** – your key is sent by email right after purchase.
 
 1. Install the free version and open Options in System Settings > Screen Saver.
 2. Paste your key (it starts with `MARBLE-`). The Mac is activated right away.
